@@ -216,3 +216,14 @@ footer {
     gap: 12px;
   }
 }
+
+/* A translated page keeps its words hidden until they are in (i18n.js). */
+.translating [data-t],
+.translating [data-t-html] {
+  visibility: hidden;
+}
+
+/* Korean breaks lines between words, as it is written. */
+:lang(ko) {
+  word-break: keep-all;
+}
