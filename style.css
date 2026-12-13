@@ -1,0 +1,218 @@
+/* Dusk's public pages: a plain, bright page on purpose, so Dusk has work to do. */
+:root {
+  --ink: #1c1b22;
+  --soft: #55525f;
+  --line: #e4e1ea;
+  --violet: #5b3dc8;
+  --paper: #fff;
+  --tint: #f5f3fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    17px/1.6 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+
+main,
+header,
+footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 28px;
+}
+
+a {
+  color: var(--violet);
+}
+
+header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+header a {
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav {
+  margin-inline-start: auto;
+  display: flex;
+  gap: 18px;
+  font-size: 15px;
+}
+
+nav a {
+  color: var(--soft);
+  font-weight: 500;
+}
+
+h1 {
+  font-size: 40px;
+  line-height: 1.1;
+  margin: 40px 0 12px;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 1.2;
+  margin: 36px 0 8px;
+}
+
+/* Headings in even lines, and no word (or Japanese syllable) left alone on
+   a paragraph's last line, in every language. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+
+p,
+li {
+  color: var(--soft);
+  text-wrap: pretty;
+}
+
+.lead {
+  font-size: 20px;
+  color: var(--ink);
+}
+
+.picture {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  display: block;
+  margin: 28px 0 8px;
+}
+
+.caption {
+  font-size: 14px;
+  margin: 0 0 24px;
+}
+
+.notes {
+  display: grid;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.note {
+  border-radius: 12px;
+  padding: 14px 16px;
+  font-size: 16px;
+}
+
+.note strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.info {
+  background: #e8f0fe;
+  color: #174ea6;
+}
+
+.good {
+  background: #e6f4ea;
+  color: #137333;
+}
+
+.warn {
+  background: #fef7e0;
+  color: #8a5a00;
+}
+
+.bad {
+  background: #fce8e6;
+  color: #b3261e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 16px;
+}
+
+th,
+td {
+  text-align: start;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+th {
+  background: var(--tint);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.primary {
+  background: var(--violet);
+  color: #fff;
+}
+
+.secondary {
+  background: var(--tint);
+  color: var(--violet);
+  border: 1px solid var(--line);
+}
+
+pre {
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-size: 14px;
+}
+
+footer {
+  padding-block: 48px;
+  font-size: 14px;
+  color: var(--soft);
+}
+
+@media (width <= 520px) {
+  h1 {
+    font-size: 32px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+}
