@@ -34,8 +34,9 @@ footer {
 
 header {
   display: flex;
+  flex-wrap: wrap; /* a long nav, in some languages, moves under the name */
   align-items: center;
-  gap: 12px;
+  gap: 8px 12px;
   padding-top: 28px;
 }
 
@@ -65,6 +66,7 @@ nav {
 nav a {
   color: var(--soft);
   font-weight: 500;
+  white-space: nowrap;
 }
 
 h1 {
@@ -225,5 +227,11 @@ footer {
 
 /* Korean breaks lines between words, as it is written. */
 :lang(ko) {
+  word-break: keep-all;
+}
+
+/* A headline that breaks only between its phrases: in Japanese and Chinese,
+   where the words say (<wbr>). */
+.phrases {
   word-break: keep-all;
 }
